@@ -2,8 +2,7 @@ cask "st-reborn" do
   version "1.11.0"
   sha256 "5740fdad2a4b83f82913420fd082d5bf2d40bc5f75b91723d6690e68308d8cd3"
 
-  url "https://github.com/JRpersonal/streborn/releases/download/v#{version}/STR-macOS.dmg",
-      verified: "github.com/JRpersonal/streborn/"
+  url "https://github.com/JRpersonal/streborn/releases/download/v#{version}/STR-macOS.dmg"
   name "ST Reborn"
   desc "Cloud-free revival for Bose SoundTouch speakers (unofficial)"
   homepage "https://st-reborn.de/"
@@ -16,7 +15,7 @@ cask "st-reborn" do
   # The app updates itself in place (it swaps its own bundle), so brew must not
   # fight it on `brew upgrade`.
   auto_updates true
-  depends_on macos: ">= :monterey"
+  depends_on macos: :monterey
 
   app "ST Reborn.app"
 
