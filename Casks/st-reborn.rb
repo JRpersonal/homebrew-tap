@@ -1,6 +1,6 @@
 cask "st-reborn" do
-  version "1.17.0"
-  sha256 "5d62a94bc8f7a2bcb874ab57f88333af8df43b1e4e2357b3b4e0af9b380a1690"
+  version "1.17.1"
+  sha256 "46e475d887161e3c2b2a349bb40b7b4c31a4e7e5cbe381b6276e9c8b201d9822"
 
   url "https://github.com/JRpersonal/streborn/releases/download/v#{version}/STR-macOS.dmg"
   name "ST Reborn"
