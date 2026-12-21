@@ -1,6 +1,6 @@
 cask "st-reborn" do
-  version "1.20.5"
-  sha256 "40f932bf49e56cf6a4d3b9287b1b1fd1a77a13dba12aff1466246e497bd56bfd"
+  version "1.21.0"
+  sha256 "8e053a9ca5c462dd5e6c1342ba0460ba99e2a3196ba89617bf570f0f99642cb9"
 
   url "https://github.com/JRpersonal/streborn/releases/download/v#{version}/STR-macOS.dmg"
   name "ST Reborn"
@@ -18,6 +18,7 @@ cask "st-reborn" do
   depends_on macos: :monterey
 
   app "ST Reborn.app"
+  binary "#{appdir}/ST Reborn.app/Contents/MacOS/strctl"
 
   zap trash: [
     "~/Library/Application Support/ST Reborn",
